@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  box-shadow: rgba(27, 31, 35, 0.04) 0px 1px 0px;
+}
+
+.nav-left, .nav-center, .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-center input {
+  width: 300px;
+  padding: 7px;
+}
+
+/* TAG FILTER MENU */
+header {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  overflow-x: auto;
+  border-bottom: 1px solid #eee;
+}
+
+header span {
+  padding: 6px 14px;
+  background: #eee;
+  border-radius: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+header .active {
+  background: black;
+  color: white;
+}
+
+/* VIDEO GRID */
+.video-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.video {
+  width: 300px;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-text {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.avatar img {
+  border-radius: 50%;
+}
+
+.text strong {
+  display: block;
+  font-size: 15px;
+}
+
+.text p, .text span {
+  margin: 0;
+  font-size: 13px;
+  color: gray;
+}
+
+/* ✅ RESPONSIVE */
+
+/* Tablet (2 per row) */
+@media (max-width: 1024px) {
+  .nav-center input { width: 200px; }
+  .video { width: 45%; }
+}
+
+/* Mobile (1 per row) */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-center input { width: 90%; }
+
+  header { flex-wrap: wrap; }
+
+  .video-container { justify-content: center; }
+
+  .video { width: 95%; }
+}
